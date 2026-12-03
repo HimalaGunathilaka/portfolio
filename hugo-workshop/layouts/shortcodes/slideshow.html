@@ -1,0 +1,84 @@
+{{ $folder := .Get "folder" | default "*" }}
+{{ $images := .Page.Resources.Match (printf "%s*" $folder) }}
+
+{{ if $images }}
+<div class="hugo-slideshow" id="slideshow-{{ .Ordinal }}">
+  <div class="slides-wrapper">
+    {{ range $index, $img := $images }}
+      <div class="slide {{ if eq $index 0 }}active{{ end }}">
+        <img src="{{ $img.RelPermalink }}" alt="{{ $img.Name }}" loading="lazy">
+        <div class="slide-caption">{{ add $index 1 }} / {{ len $images }}</div>
+      </div>
+    {{ end }}
+  </div>
+
+  <button class="slide-btn prev" aria-label="Previous slide">&#10094;</button>
+  <button class="slide-btn next" aria-label="Next slide">&#10095;</button>
+</div>
+
+<style>
+  .hugo-slideshow {
+    position: relative;
+    max-width: 800px;
+    margin: 1.5rem auto;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #111;
+  }
+  .slide {
+    display: none;
+    text-align: center;
+  }
+  .slide.active {
+    display: block;
+  }
+  .slide img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+  .slide-caption {
+    color: #eee;
+    font-size: 0.85rem;
+    padding: 8px;
+    background: rgba(0, 0, 0, 0.7);
+  }
+  .slide-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 4px;
+    transition: background 0.2s;
+  }
+  .slide-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+  }
+  .slide-btn.prev { left: 10px; }
+  .slide-btn.next { right: 10px; }
+</style>
+
+<script>
+  (function() {
+    const container = document.getElementById("slideshow-{{ .Ordinal }}");
+    const slides = container.querySelectorAll(".slide");
+    let current = 0;
+
+    function showSlide(index) {
+      slides[current].classList.remove("active");
+      current = (index + slides.length) % slides.length;
+      slides[current].classList.add("active");
+    }
+
+    container.querySelector(".prev").addEventListener("click", () => showSlide(current - 1));
+    container.querySelector(".next").addEventListener("click", () => showSlide(current + 1));
+  })();
+</script>
+{{ end }}

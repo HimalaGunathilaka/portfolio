@@ -1,51 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Portfolio</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="">
+    <meta name="generator" content="Hugo 0.165.0">
+    
+    
+    
+      <meta name="robots" content="index, follow">
+    
+    
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>රූප කම්මල</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" href="./favicon.ico" type="image/x-icon">
-</head>
+    <link rel="stylesheet" href="/portfolio/ananke/css/main.02a37ad6c4e155c542d276915a0e3f83f5c7c5fec443350f6e60753f1679b7a7.css" integrity="sha256-AqN61sThVcVC0naRWg4/g/XHxf7EQzUPbmB1PxZ5t6c=" crossorigin="anonymous">
+    <script>
+  (function () {
+    "use strict";
 
-<body>
+    
+    
+    function revealButtons() {
+      var buttons = document.querySelectorAll(".code-block .code-copy[hidden]");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].hidden = false;
+      }
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", revealButtons);
+    } else {
+      revealButtons();
+    }
 
-    <center>
-        <h1 class="tooltip">
-            <span class="tooltiptext">Digital Forge</span>
-            රූප කම්මල
+    function flash(button) {
+      var label = button.querySelector(".code-copy-label");
+      var previous = label ? label.textContent : null;
+      button.classList.add("is-copied");
+      if (label) label.textContent = "Copied";
+      window.setTimeout(function () {
+        button.classList.remove("is-copied");
+        if (label && previous !== null) label.textContent = previous;
+      }, 2000);
+    }
+
+    function legacyCopy(text) {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "absolute";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(area);
+      return ok;
+    }
+
+    function copyFrom(button) {
+      var container = button.closest(".code-block");
+      if (!container) return;
+      var pre = container.querySelector("pre");
+      if (!pre) return;
+      var source = pre.querySelector("code") || pre;
+      var text = source.innerText;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          function () { flash(button); },
+          function () { if (legacyCopy(text)) flash(button); }
+        );
+      } else if (legacyCopy(text)) {
+        flash(button);
+      }
+    }
+
+    document.addEventListener("click", function (event) {
+      var button = event.target.closest(".code-copy");
+      if (button) copyFrom(button);
+    });
+  })();
+</script>
+
+    
+      
+
+    
+
+    
+    
+      <link href="/portfolio/index.xml" rel="alternate" type="application/rss+xml" title="Portfolio" />
+      <link href="/portfolio/index.xml" rel="feed" type="application/rss+xml" title="Portfolio" />
+      
+    
+
+    
+      <link rel="canonical" href="https://himalagunathilaka.github.io/portfolio/">
+    
+
+    
+    
+    <meta property="og:url" content="https://himalagunathilaka.github.io/portfolio/">
+	<meta property="og:site_name" content="Portfolio">
+	<meta property="og:title" content="Portfolio">
+	<meta property="og:description" content="Welcome! Hi, I am Himala Gunathilaka, a Computer Science and Engineering undergratuat from university of moratuwa, enthusiatic about embedded systems, linux, mathematics and game development. You can find my portfolio here.
+Explore my Projects View my side activities">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="website">
+
+	<meta itemprop="name" content="Portfolio">
+	<meta itemprop="description" content="Welcome! Hi, I am Himala Gunathilaka, a Computer Science and Engineering undergratuat from university of moratuwa, enthusiatic about embedded systems, linux, mathematics and game development. You can find my portfolio here.
+Explore my Projects View my side activities">
+	<meta itemprop="datePublished" content="2026-11-20T00:00:00+00:00">
+	<meta itemprop="dateModified" content="2026-11-20T00:00:00+00:00">
+	<meta itemprop="wordCount" content="38">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Portfolio">
+	<meta name="twitter:description" content="Welcome! Hi, I am Himala Gunathilaka, a Computer Science and Engineering undergratuat from university of moratuwa, enthusiatic about embedded systems, linux, mathematics and game development. You can find my portfolio here.
+Explore my Projects View my side activities">
+
+      
+      
+    
+	
+  </head><body class="ma0 avenir bg-near-white production is-home">
+
+  <header>
+    <div class="pb3-m pb6-l bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l center items-center justify-between">
+    <a href="/portfolio/" class="f3 fw2 hover-white white-90 dib no-underline">
+      
+        Portfolio
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+      <div class="ananke-socials"></div>
+
+    </div>
+  </div>
+</nav>
+
+      
+      <div class="tc-l pv3 ph3 ph4-ns">
+        <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
+          Portfolio
         </h1>
-    </center>
-
-    <div>
-        <p style="text-align: left; padding-inline: 200px;">
-            Hi there!! Welcome to "රූප කම්මල".<br>
-            I am Himala Gunathilaka.<br>
-            An undergratuate at University of moratuwa.<br>
-            If your are reading, this is my attempt at bragging.<br>
-            I hope you enjoy!!
-        </p>
+        
+      </div>
     </div>
+  </header>
 
-    <div>
-        <center>
+<main class="pb7" role="main"><article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy nested-links mid-gray">
+    <h1 id="welcome">Welcome!</h1>
+<p>Hi, I am Himala Gunathilaka, a Computer Science and Engineering undergratuat from university of moratuwa, enthusiatic about embedded systems, linux, mathematics and game development. You can find my portfolio here.</p>
+<ul>
+<li><a href="/projects/">Explore my Projects</a></li>
+<li><a href="/activities/">View my side activities</a></li>
+</ul>
 
-            <a href="team/team.html">
-                <button>
-                    Cool Team projects
-                </button>
+  </article>
+
+  
+  
+  
+  
+  
+
+  
+    <div class="pa3 pa4-ns w-100 w-70-ns center">
+      
+
+      <section class="w-100 mw8">
+        
+        
+          <div class="w-100 mb4 relative">
+            
+
+<article class="bb b--black-10">
+  <div class="db pv4 ph3 ph0-l dark-gray no-underline">
+    <div class="flex-column flex-row-ns flex">
+      
+      <div class="blah w-100">
+        
+          <time class="f6 db" datetime="2026-11-20T00:00:00Z">November 20, 2026</time>
+        
+        <h1 class="f3 fw1 athelas mt0 lh-title">
+          <a href="/portfolio/projects/project-box-knight/" class="color-inherit dim link">
+            Box Knight
             </a>
-
-            <a href="solo.html">
-                <button>
-                    Wacky Solo projects
-                </button>
-            </a>
-        </center>
+        </h1>
+        <div class="f6 f5-l lh-copy nested-copy-line-height nested-links">
+          A simple game to test out different game mechanics I keep finding.
+        </div>
+        <a href="/portfolio/projects/project-box-knight/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+      </div>
     </div>
-    <script src="index.js"></script>
+  </div>
+</article>
+
+          </div>
+        
+          <div class="w-100 mb4 relative">
+            
+
+<article class="bb b--black-10">
+  <div class="db pv4 ph3 ph0-l dark-gray no-underline">
+    <div class="flex-column flex-row-ns flex">
+      
+      <div class="blah w-100">
+        
+          <time class="f6 db" datetime="2026-10-30T00:00:00Z">October 30, 2026</time>
+        
+        <h1 class="f3 fw1 athelas mt0 lh-title">
+          <a href="/portfolio/projects/project-fpga/" class="color-inherit dim link">
+            Game of life on FPGA
+            </a>
+        </h1>
+        <div class="f6 f5-l lh-copy nested-copy-line-height nested-links">
+          A &lsquo;Conway Game of Life&rsquo; implemented on a FPGA additional player mechanics.
+        </div>
+        <a href="/portfolio/projects/project-fpga/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+          </div>
+        
+          <div class="w-100 mb4 relative">
+            
+
+<article class="bb b--black-10">
+  <div class="db pv4 ph3 ph0-l dark-gray no-underline">
+    <div class="flex-column flex-row-ns flex">
+      
+      <div class="blah w-100">
+        
+          <time class="f6 db" datetime="2026-06-01T00:00:00Z">June 1, 2026</time>
+        
+        <h1 class="f3 fw1 athelas mt0 lh-title">
+          <a href="/portfolio/projects/project-fyp/" class="color-inherit dim link">
+            Language guided Visuomotor Policies
+            </a>
+        </h1>
+        <div class="f6 f5-l lh-copy nested-copy-line-height nested-links">
+          This is my Final Year Project.
+        </div>
+        <a href="/portfolio/projects/project-fyp/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+          </div>
+        
+      </section>
+
+      
+        <section class="w-100">
+          <h1 class="f3">More</h1>
+          
+          
+            <h2 class="f5 fw4 mb4 dib mr3">
+              <a href="/portfolio/projects/project-iotea/" class="link black dim">
+                Tea Withering Assistant
+              </a>
+            </h2>
+          
+        </section>
+      
+
+    </div>
+  
+</main><footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="https://himalagunathilaka.github.io/portfolio/" >
+    &copy;  Portfolio 2026 
+  </a>
+    <div><div class="ananke-socials"></div>
+</div>
+  </div>
+</footer>
 </body>
-
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Python on Portfolio</title>
+		<link>https://himalagunathilaka.github.io/portfolio/tags/python/</link>
+		<description>Recent content in Python on Portfolio</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://himalagunathilaka.github.io/portfolio/tags/python/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Language guided Visuomotor Policies</title>
+				<link>https://himalagunathilaka.github.io/portfolio/projects/project-fyp/</link>
+				<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+				<guid>https://himalagunathilaka.github.io/portfolio/projects/project-fyp/</guid>
+				<description>This is my Final Year Project.</description>
+			</item>
+	</channel>
+</rss>
