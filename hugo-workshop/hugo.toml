@@ -1,0 +1,5 @@
+baseURL = 'https://himalagunathilaka.github.io/portfolio/'
+locale = 'en-us'
+title = 'Portfolio'
+theme = 'ananke'
+publishDir = "../docs"

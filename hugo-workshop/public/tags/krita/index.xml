@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Krita on Himala Gunathilaka</title>
+		<link>http://localhost:1313/tags/krita/</link>
+		<description>Recent content in Krita on Himala Gunathilaka</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/krita/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Box Knight</title>
+				<link>http://localhost:1313/projects/project-box-knight/</link>
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/project-box-knight/</guid>
+				<description>A simple game to test out different game mechanics I keep finding.</description>
+			</item>
+	</channel>
+</rss>
