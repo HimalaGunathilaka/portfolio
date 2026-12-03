@@ -1,0 +1,3 @@
+[submodule "hugo-workshop/themes/ananke"]
+	path = hugo-workshop/themes/ananke
+	url = https://github.com/gohugo-ananke/ananke
