@@ -117,6 +117,7 @@
 	<meta itemprop="description" content="A ‘Conway Game of Life’ implemented on a FPGA additional player mechanics.">
 	<meta itemprop="datePublished" content="2026-10-30T00:00:00+00:00">
 	<meta itemprop="dateModified" content="2026-10-30T00:00:00+00:00">
+	<meta itemprop="wordCount" content="47">
 	<meta itemprop="keywords" content="Basys3,VHDL">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Game of life on FPGA">
@@ -168,7 +169,226 @@
       
       
     </header>
-    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-100-l"><ul class="pa0">
+    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-100-l"><h2 id="project-gallery">Project Gallery</h2>
+
+
+
+
+
+<div class="hugo-slideshow" id="slideshow-0">
+  <div class="slides-wrapper">
+
+    
+
+      
+      
+      
+
+      <div class="slide active">
+
+        <div class="slide-image">
+          <img
+            src="/portfolio/projects/project-fpga/gallery/01-all_stuff_hu_a185def3363d482e.webp"
+            srcset="
+              /portfolio/projects/project-fpga/gallery/01-all_stuff_hu_dee94e740507a20f.webp 480w,
+              /portfolio/projects/project-fpga/gallery/01-all_stuff_hu_a185def3363d482e.webp 800w,
+              /portfolio/projects/project-fpga/gallery/01-all_stuff_hu_ecc72c4652721570.webp 1200w
+            "
+            sizes="(max-width: 800px) 100vw, 800px"
+            alt="gallery/01-all_stuff.png"
+            width="800"
+            height="602"
+            
+              loading="eager"
+              fetchpriority="high"
+            
+            decoding="async"
+          >
+        </div>
+
+        <div class="slide-caption">
+          1 / 2
+        </div>
+
+      </div>
+    
+
+      
+      
+      
+
+      <div class="slide ">
+
+        <div class="slide-image">
+          <img
+            src="/portfolio/projects/project-fpga/gallery/02-team_hu_cb32166e201d8c81.webp"
+            srcset="
+              /portfolio/projects/project-fpga/gallery/02-team_hu_90a2e7df6f39940d.webp 480w,
+              /portfolio/projects/project-fpga/gallery/02-team_hu_cb32166e201d8c81.webp 800w,
+              /portfolio/projects/project-fpga/gallery/02-team_hu_a6caf3adb52653af.webp 1200w
+            "
+            sizes="(max-width: 800px) 100vw, 800px"
+            alt="gallery/02-team.png"
+            width="800"
+            height="602"
+            
+              loading="lazy"
+            
+            decoding="async"
+          >
+        </div>
+
+        <div class="slide-caption">
+          2 / 2
+        </div>
+
+      </div>
+    
+
+  </div>
+
+  
+    <button class="slide-btn prev" aria-label="Previous slide">
+      &#10094;
+    </button>
+
+    <button class="slide-btn next" aria-label="Next slide">
+      &#10095;
+    </button>
+  
+
+</div>
+
+<style>
+.hugo-slideshow {
+  position: relative;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #111;
+}
+
+.slide {
+  display: none;
+  text-align: center;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-caption {
+  color: #eee;
+  font-size: 0.85rem;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  z-index: 2;
+}
+
+.slide-btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.slide-btn.prev {
+  left: 10px;
+}
+
+.slide-btn.next {
+  right: 10px;
+}
+
+@media (max-width: 600px) {
+  .slide-btn {
+    padding: 8px 12px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  const container = document.getElementById("slideshow-0");
+
+  if (!container) return;
+
+  const slides = container.querySelectorAll(".slide");
+  const total = slides.length;
+
+  if (total <= 1) return;
+
+  let current = 0;
+
+  function preloadSlide(index) {
+    const img = slides[index].querySelector("img");
+
+    if (!img || img.dataset.preloaded) return;
+
+    const preload = new Image();
+    preload.src = img.currentSrc || img.src;
+
+    img.dataset.preloaded = "true";
+  }
+
+  function showSlide(index) {
+    slides[current].classList.remove("active");
+
+    current = (index + total) % total;
+
+    slides[current].classList.add("active");
+
+    
+    preloadSlide((current + 1) % total);
+  }
+
+  container.querySelector(".prev")
+    .addEventListener("click", () => {
+      showSlide(current - 1);
+    });
+
+  container.querySelector(".next")
+    .addEventListener("click", () => {
+      showSlide(current + 1);
+    });
+
+  
+  preloadSlide(1);
+
+})();
+</script>
+
+
+
+<h2 id="overview">Overview</h2>
+<p>This project is a semester project where we were assinged to find a use for FPGAs. Our project theme was to build a simple game using &ldquo;Conway Game of Life&rdquo;.
+<a href="https://youtu.be/k_CE0ptEqN8">Watch here for our Project video</a></p>
+<ul class="pa0">
   
 </ul><ul class="pa0">
   
