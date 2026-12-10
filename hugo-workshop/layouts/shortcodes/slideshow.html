@@ -1,84 +1,184 @@
 {{ $folder := .Get "folder" | default "*" }}
 {{ $images := .Page.Resources.Match (printf "%s*" $folder) }}
+{{ $total := len $images }}
 
-{{ if $images }}
+{{ if $total }}
 <div class="hugo-slideshow" id="slideshow-{{ .Ordinal }}">
   <div class="slides-wrapper">
+
     {{ range $index, $img := $images }}
+
+      {{ $small := $img.Resize "480x webp q75" }}
+      {{ $medium := $img.Resize "800x webp q80" }}
+      {{ $large := $img.Resize "1200x webp q80" }}
+
       <div class="slide {{ if eq $index 0 }}active{{ end }}">
-        <img src="{{ $img.RelPermalink }}" alt="{{ $img.Name }}" loading="lazy">
-        <div class="slide-caption">{{ add $index 1 }} / {{ len $images }}</div>
+
+        <div class="slide-image">
+          <img
+            src="{{ $medium.RelPermalink }}"
+            srcset="
+              {{ $small.RelPermalink }} 480w,
+              {{ $medium.RelPermalink }} 800w,
+              {{ $large.RelPermalink }} 1200w
+            "
+            sizes="(max-width: 800px) 100vw, 800px"
+            alt="{{ $img.Name }}"
+            width="{{ $medium.Width }}"
+            height="{{ $medium.Height }}"
+            {{ if eq $index 0 }}
+              loading="eager"
+              fetchpriority="high"
+            {{ else }}
+              loading="lazy"
+            {{ end }}
+            decoding="async"
+          >
+        </div>
+
+        <div class="slide-caption">
+          {{ add $index 1 }} / {{ $total }}
+        </div>
+
       </div>
     {{ end }}
+
   </div>
 
-  <button class="slide-btn prev" aria-label="Previous slide">&#10094;</button>
-  <button class="slide-btn next" aria-label="Next slide">&#10095;</button>
+  {{ if gt $total 1 }}
+    <button class="slide-btn prev" aria-label="Previous slide">
+      &#10094;
+    </button>
+
+    <button class="slide-btn next" aria-label="Next slide">
+      &#10095;
+    </button>
+  {{ end }}
+
 </div>
 
 <style>
-  .hugo-slideshow {
-    position: relative;
-    max-width: 800px;
-    margin: 1.5rem auto;
-    overflow: hidden;
-    border-radius: 8px;
-    background: #111;
-  }
-  .slide {
-    display: none;
-    text-align: center;
-  }
-  .slide.active {
-    display: block;
-  }
-  .slide img {
-    width: 100%;
-    max-height: 500px;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto;
-  }
-  .slide-caption {
-    color: #eee;
-    font-size: 0.85rem;
-    padding: 8px;
-    background: rgba(0, 0, 0, 0.7);
-  }
+.hugo-slideshow {
+  position: relative;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #111;
+}
+
+.slide {
+  display: none;
+  text-align: center;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.slide-caption {
+  color: #eee;
+  font-size: 0.85rem;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  z-index: 2;
+}
+
+.slide-btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.slide-btn.prev {
+  left: 10px;
+}
+
+.slide-btn.next {
+  right: 10px;
+}
+
+@media (max-width: 600px) {
   .slide-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(0, 0, 0, 0.6);
-    color: white;
-    border: none;
-    padding: 12px 16px;
-    cursor: pointer;
-    font-size: 18px;
-    border-radius: 4px;
-    transition: background 0.2s;
+    padding: 8px 12px;
   }
-  .slide-btn:hover {
-    background: rgba(0, 0, 0, 0.9);
-  }
-  .slide-btn.prev { left: 10px; }
-  .slide-btn.next { right: 10px; }
+}
 </style>
 
 <script>
-  (function() {
-    const container = document.getElementById("slideshow-{{ .Ordinal }}");
-    const slides = container.querySelectorAll(".slide");
-    let current = 0;
+(function() {
+  const container = document.getElementById("slideshow-{{ .Ordinal }}");
 
-    function showSlide(index) {
-      slides[current].classList.remove("active");
-      current = (index + slides.length) % slides.length;
-      slides[current].classList.add("active");
-    }
+  if (!container) return;
 
-    container.querySelector(".prev").addEventListener("click", () => showSlide(current - 1));
-    container.querySelector(".next").addEventListener("click", () => showSlide(current + 1));
-  })();
+  const slides = container.querySelectorAll(".slide");
+  const total = slides.length;
+
+  if (total <= 1) return;
+
+  let current = 0;
+
+  function preloadSlide(index) {
+    const img = slides[index].querySelector("img");
+
+    if (!img || img.dataset.preloaded) return;
+
+    const preload = new Image();
+    preload.src = img.currentSrc || img.src;
+
+    img.dataset.preloaded = "true";
+  }
+
+  function showSlide(index) {
+    slides[current].classList.remove("active");
+
+    current = (index + total) % total;
+
+    slides[current].classList.add("active");
+
+    // Preload the next image
+    preloadSlide((current + 1) % total);
+  }
+
+  container.querySelector(".prev")
+    .addEventListener("click", () => {
+      showSlide(current - 1);
+    });
+
+  container.querySelector(".next")
+    .addEventListener("click", () => {
+      showSlide(current + 1);
+    });
+
+  // Prepare the next slide
+  preloadSlide(1);
+
+})();
 </script>
+
 {{ end }}
