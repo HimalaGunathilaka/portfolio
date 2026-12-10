@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Arduino on Portfolio</title>
-		<link>https://himalagunathilaka.github.io/portfolio/tags/arduino/</link>
+		<link>http://localhost:1313/portfolio/tags/arduino/</link>
 		<description>Recent content in Arduino on Portfolio</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://himalagunathilaka.github.io/portfolio/tags/arduino/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/portfolio/tags/arduino/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Tea Withering Assistant</title>
-				<link>https://himalagunathilaka.github.io/portfolio/projects/project-iotea/</link>
+				<link>http://localhost:1313/portfolio/projects/project-iotea/</link>
 				<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-				<guid>https://himalagunathilaka.github.io/portfolio/projects/project-iotea/</guid>
+				<guid>http://localhost:1313/portfolio/projects/project-iotea/</guid>
 				<description>A device to detect the optimal moisture level of withering tea.</description>
 			</item>
 	</channel>

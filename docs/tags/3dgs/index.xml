@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>3DGS on Portfolio</title>
-		<link>https://himalagunathilaka.github.io/portfolio/tags/3dgs/</link>
+		<link>http://localhost:1313/portfolio/tags/3dgs/</link>
 		<description>Recent content in 3DGS on Portfolio</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://himalagunathilaka.github.io/portfolio/tags/3dgs/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/portfolio/tags/3dgs/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Language guided Visuomotor Policies</title>
-				<link>https://himalagunathilaka.github.io/portfolio/projects/project-fyp/</link>
+				<link>http://localhost:1313/portfolio/projects/project-fyp/</link>
 				<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-				<guid>https://himalagunathilaka.github.io/portfolio/projects/project-fyp/</guid>
+				<guid>http://localhost:1313/portfolio/projects/project-fyp/</guid>
 				<description>This is my Final Year Project.</description>
 			</item>
 	</channel>

@@ -2,63 +2,63 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://himalagunathilaka.github.io/portfolio/</loc>
+    <loc>http://localhost:1313/portfolio/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/audacity/</loc>
+    <loc>http://localhost:1313/portfolio/tags/audacity/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/projects/project-box-knight/</loc>
+    <loc>http://localhost:1313/portfolio/projects/project-box-knight/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/godot/</loc>
+    <loc>http://localhost:1313/portfolio/tags/godot/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/kdenlive/</loc>
+    <loc>http://localhost:1313/portfolio/tags/kdenlive/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/krita/</loc>
+    <loc>http://localhost:1313/portfolio/tags/krita/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/projects/</loc>
+    <loc>http://localhost:1313/portfolio/projects/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/</loc>
+    <loc>http://localhost:1313/portfolio/tags/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/basys3/</loc>
+    <loc>http://localhost:1313/portfolio/tags/basys3/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/projects/project-fpga/</loc>
+    <loc>http://localhost:1313/portfolio/projects/project-fpga/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/vhdl/</loc>
+    <loc>http://localhost:1313/portfolio/tags/vhdl/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/3dgs/</loc>
+    <loc>http://localhost:1313/portfolio/tags/3dgs/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/arduino/</loc>
+    <loc>http://localhost:1313/portfolio/tags/arduino/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/esp32/</loc>
+    <loc>http://localhost:1313/portfolio/tags/esp32/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/github-actions/</loc>
+    <loc>http://localhost:1313/portfolio/tags/github-actions/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/projects/project-fyp/</loc>
+    <loc>http://localhost:1313/portfolio/projects/project-fyp/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/mqtt/</loc>
+    <loc>http://localhost:1313/portfolio/tags/mqtt/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/tags/python/</loc>
+    <loc>http://localhost:1313/portfolio/tags/python/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/projects/project-iotea/</loc>
+    <loc>http://localhost:1313/portfolio/projects/project-iotea/</loc>
     <lastmod>2026-06-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://himalagunathilaka.github.io/portfolio/categories/</loc>
+    <loc>http://localhost:1313/portfolio/categories/</loc>
   </url>
 </urlset>
